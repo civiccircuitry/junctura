@@ -25,7 +25,7 @@ PAGES = {}
 
 PAGES["index"] = ("Junctura", "Research, data and digital infrastructure for communities in Northeastern Pennsylvania.", f"""
 <h1>Research, data and digital infrastructure for Northeastern Pennsylvania</h1>
-<p class="lede">Junctura Media builds the maps, data systems and websites that local governments, nonprofits and community groups need, and runs free public projects that put the region's records and data within anyone's reach.</p>
+<p class="lede">Junctura Media builds the maps, data systems and websites that local governments, nonprofits and community groups need. Through its community program, Civic Circuitry, it also runs free public projects that put the region's records and data within anyone's reach.</p>
 <p><a href="services.html">See the services</a> or write to {MAIL}.</p>
 
 <h2>Services</h2>
@@ -36,11 +36,9 @@ PAGES["index"] = ("Junctura", "Research, data and digital infrastructure for com
   <li><h3>Content</h3><p>Multimedia, video, curriculum, and data and mapping products for outreach and teaching.</p></li>
 </ul>
 
-<h2>Public projects</h2>
+<h2>Community program</h2>
 <ul class="projects">
-  <li><h3><a href="https://civiccircuitry.com">Civic Circuitry</a></h3><p>Junctura's community program: participatory research and digital media made with residents.</p></li>
-  <li><h3><a href="https://nepanext.com">NEPA Next</a></h3><p>A civic and policy lab for Northeastern Pennsylvania, updated every Friday. A Civic Circuitry project.</p></li>
-  <li><h3><a href="https://nepadata.com">NEPA Data</a></h3><p>Open data, maps and plain readings for the region's ten counties. A NEPA Next project.</p></li>
+  <li><h3><a href="https://civiccircuitry.com">Civic Circuitry</a></h3><p>Junctura's community program: participatory research and digital media made with residents. Its public projects are free to use, and you can find them all at <a href="https://civiccircuitry.com/projects.html">civiccircuitry.com</a>.</p></li>
 </ul>
 <p class="write">Have a project in mind, or a question about your community? <a href="contact.html">Get in touch</a>. A first conversation is always welcome.</p>
 """)
@@ -65,16 +63,12 @@ PAGES["services"] = ("Services", "Research support, data services, digital infra
 <p class="write">Interested? Write to {MAIL} with a few lines about what you have in mind. There is no need to have everything worked out; a short first conversation is the best place to start. Any work is scoped and priced in writing before it begins.</p>
 """)
 
-PAGES["projects"] = ("Projects", "Civic Circuitry, NEPA Next and NEPA Data, the public projects of Junctura Media.", """
+PAGES["projects"] = ("Projects", "Civic Circuitry, the community program of Junctura Media.", """
 <h1>Projects</h1>
-<p class="lede">Alongside client work, Junctura runs public projects that are free to use.</p>
+<p class="lede">Alongside client work, Junctura runs a community program whose projects are free to use.</p>
 <ul class="projects">
   <li><h3><a href="https://civiccircuitry.com">Civic Circuitry</a></h3><span class="site">civiccircuitry.com</span>
-    <p>Junctura's community program. Civic Circuitry uses participatory action research and digital media to work with residents on the questions that shape their places, and it is the home of the projects below.</p></li>
-  <li><h3><a href="https://nepanext.com">NEPA Next</a></h3><span class="site">nepanext.com</span>
-    <p>A civic and policy lab for Northeastern Pennsylvania, and a Civic Circuitry project. It keeps a weekly record of the region's public decisions, a rundown of news and research, reports, and resources for policy and development. Updated every Friday.</p></li>
-  <li><h3><a href="https://nepadata.com">NEPA Data</a></h3><span class="site">nepadata.com</span>
-    <p>An open data hub for the ten counties of Northeastern Pennsylvania, and a NEPA Next project: maps, tables and plain readings, with every figure naming its source.</p></li>
+    <p>Junctura's community program. Civic Circuitry uses participatory action research and digital media to work with residents on the questions that shape their places. Its current projects are listed on the <a href="https://civiccircuitry.com/projects.html">Civic Circuitry projects page</a>.</p></li>
 </ul>
 <p>Earlier projects, now closed, are described on the <a href="about.html#earlier">About</a> page.</p>
 """)
@@ -114,8 +108,8 @@ def support_buttons():
 
 
 PAGES["support"] = ("Support and policies", "How reader support works, and Junctura's refund, cancellation and privacy policies.", f"""
-<h1>Support the public projects</h1>
-<p class="lede">NEPA Next, NEPA Data and Civic Circuitry are free for everyone to read and use. If you find them useful and would like to help keep them going, a one time or monthly contribution is warmly appreciated.</p>
+<h1>Support Civic Circuitry</h1>
+<p class="lede">Civic Circuitry and its projects are free for everyone to read and use. If you find them useful and would like to help keep them going, a one time or monthly contribution is warmly appreciated.</p>
 {support_buttons()}
 <p>Thank you. Every bit of support goes toward keeping the projects running and growing.</p>
 
