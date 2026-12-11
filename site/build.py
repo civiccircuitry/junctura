@@ -201,13 +201,14 @@ def page(slug, title, desc, body, css_ver):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="brand/junctura_favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css?v={css_ver}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <div class="wrap">
 <header class="mast">
-  <a class="word" href="index.html" aria-label="Junctura Media, home">Junctura</a>
+  <a class="brand" href="index.html"><picture><source srcset="brand/junctura_horizontal_color_dark.svg" media="(prefers-color-scheme: dark)"><img src="brand/junctura_horizontal_color_light.svg" alt="Junctura Media, home" width="167" height="40"></picture></a>
   <nav aria-label="Site">{nav}</nav>
 </header>
 <main id="main">{body}</main>
@@ -245,6 +246,7 @@ def main():
     shutil.copy(os.path.join(SITE, "style.css"), OUT)
     for f in os.listdir(os.path.join(SITE, "fonts")):
         shutil.copy(os.path.join(SITE, "fonts", f), os.path.join(OUT, "fonts", f))
+    shutil.copytree(os.path.join(SITE, "brand"), os.path.join(OUT, "brand"))
     open(os.path.join(OUT, "CNAME"), "w").write("junctura.org")
     open(os.path.join(OUT, ".nojekyll"), "w").write("")
     open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nAllow: /\n")

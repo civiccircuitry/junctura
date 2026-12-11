@@ -1,27 +1,27 @@
-@font-face { font-family: "Literata"; font-weight: 600; font-style: normal; font-display: swap; src: url(fonts/literata-latin-600-normal.woff2) format("woff2"); }
 @font-face { font-family: "Public Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url(fonts/public-sans-latin-400-normal.woff2) format("woff2"); }
 @font-face { font-family: "Public Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url(fonts/public-sans-latin-400-italic.woff2) format("woff2"); }
 @font-face { font-family: "Public Sans"; font-weight: 600; font-style: normal; font-display: swap; src: url(fonts/public-sans-latin-600-normal.woff2) format("woff2"); }
 
 :root {
-  --paper: #f5f6f4;
+  /* the Junctura palette from the 2026 marks: graphite and umber; linen and clay in the dark */
+  --paper: #f4f6f8;
   --panel: #ffffff;
-  --ink: #192021;
-  --muted: #536060;
-  --rule: #d6dcd9;
-  --accent: #23584c;
+  --ink: #1f2421;
+  --muted: #545b57;
+  --rule: #d9dddc;
+  --accent: #7a4a2c;
   --on-accent: #ffffff;
-  --focus: #a9741e;
+  --focus: #7a4a2c;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #121716; --panel: #192120; --ink: #e4e9e7; --muted: #a3b0ad; --rule: #2c3634;
-    --accent: #84c4b2; --on-accent: #10201c; --focus: #e0ad5a;
+    --paper: #0f1720; --panel: #161f29; --ink: #e9e4dc; --muted: #b3aca2; --rule: #29323c;
+    --accent: #d39b74; --on-accent: #0f1720; --focus: #d39b74;
   }
 }
 :root[data-theme="dark"] {
-  --paper: #121716; --panel: #192120; --ink: #e4e9e7; --muted: #a3b0ad; --rule: #2c3634;
-  --accent: #84c4b2; --on-accent: #10201c; --focus: #e0ad5a;
+  --paper: #0f1720; --panel: #161f29; --ink: #e9e4dc; --muted: #b3aca2; --rule: #29323c;
+  --accent: #d39b74; --on-accent: #0f1720; --focus: #d39b74;
 }
 
 * { box-sizing: border-box; }
@@ -39,15 +39,17 @@ a:hover { text-decoration-thickness: 2px; }
 .wrap { max-width: 68rem; margin: 0 auto; padding: 0 16px; }
 @media (min-width: 48rem) { .wrap { padding: 0 2rem; } }
 
-.mast { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 2rem; padding-top: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
-.word { font-family: "Literata", Georgia, serif; font-weight: 600; font-size: 1.6rem; letter-spacing: 0.01em; color: var(--ink); text-decoration: none; }
+.mast { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 2rem; padding-top: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--rule); }
+.brand { display: inline-block; line-height: 0; }
+.brand img { height: 40px; width: auto; }
+@media (max-width: 30rem) { .brand img { height: 34px; } }
 nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 nav a { color: var(--ink); text-decoration: none; padding: 0.15rem 0; border-bottom: 2px solid transparent; }
 nav a:hover { border-bottom-color: var(--rule); }
 nav a[aria-current="page"] { border-bottom-color: var(--accent); }
 
 main { padding-top: 3rem; padding-bottom: 4rem; }
-h1, h2, h3 { font-family: "Literata", Georgia, serif; font-weight: 600; line-height: 1.2; }
+h1, h2, h3 { font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; }
 h1 { font-size: clamp(2rem, 5vw, 2.9rem); margin: 0 0 1rem; max-width: 22ch; }
 h2 { font-size: 1.5rem; margin: 3rem 0 1rem; }
 h3 { font-size: 1.2rem; margin: 0 0 0.4rem; }

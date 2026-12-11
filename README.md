@@ -10,4 +10,4 @@ python3 site/build.py
 
 The build stops without writing anything if a page has a character outside ASCII, a dash in its text, or a support link that is not a Stripe payment link.
 
-Fonts: Literata and Public Sans, both under the SIL Open Font License (see `site/fonts`).
+Font: Public Sans, under the SIL Open Font License (see `site/fonts`). The marks in `site/brand` are the Junctura Media logo files.
