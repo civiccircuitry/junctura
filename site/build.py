@@ -42,6 +42,7 @@ PAGES["index"] = ("Junctura", "Research, data and digital infrastructure for com
   <li><h3><a href="https://nepanext.com">NEPA Next</a></h3><p>A civic and policy lab for Northeastern Pennsylvania, updated every Friday. A Civic Circuitry project.</p></li>
   <li><h3><a href="https://nepadata.com">NEPA Data</a></h3><p>Open data, maps and plain readings for the region's ten counties. A NEPA Next project.</p></li>
 </ul>
+<p class="write">Have a project in mind, or a question about your community? <a href="contact.html">Get in touch</a>. A first conversation is always welcome.</p>
 """)
 
 PAGES["services"] = ("Services", "Research support, data services, digital infrastructure and content from Junctura Media.", f"""
@@ -61,7 +62,7 @@ PAGES["services"] = ("Services", "Research support, data services, digital infra
     <p>Material made for outreach, teaching and public meetings.</p>
     <ul><li>Custom multimedia projects</li><li>Video</li><li>Curriculum development</li><li>Data and mapping products</li><li>Drone imagery</li></ul></li>
 </ul>
-<p class="write">To start a project, write to {MAIL} with what you need. Work is scoped and priced in writing before it begins.</p>
+<p class="write">Interested? Write to {MAIL} with a few lines about what you have in mind. There is no need to have everything worked out; a short first conversation is the best place to start. Any work is scoped and priced in writing before it begins.</p>
 """)
 
 PAGES["projects"] = ("Projects", "Civic Circuitry, NEPA Next and NEPA Data, the public projects of Junctura Media.", """
@@ -80,18 +81,23 @@ PAGES["projects"] = ("Projects", "Civic Circuitry, NEPA Next and NEPA Data, the 
 
 PAGES["about"] = ("About", "Junctura Media, a Pennsylvania business in Wilkes-Barre, and its earlier projects.", """
 <h1>About</h1>
-<p class="lede">Junctura Media is a Pennsylvania business in Wilkes-Barre, owned and run by Frank Sindaco.</p>
-<p>It was registered in 2023 as Commonwealth Digital Media and took the name Junctura Media in 2024. The work has stayed the same: research, data and digital tools for communities, with public projects that anyone can use.</p>
+<p class="lede">Junctura Media is a small Pennsylvania business in Wilkes-Barre, owned and run by Frank Sindaco.</p>
+<p>It was registered in 2023 as Commonwealth Digital Media and took the name Junctura Media in 2024. The aim has stayed the same throughout: to make public information easier for communities to find, read and use, and to build the tools that help them do it.</p>
+<p>If any of that sounds useful to you, <a href="contact.html">say hello</a>.</p>
 
 <h2 id="earlier">Earlier projects</h2>
-<p>These projects are closed. Their materials are kept in Junctura's archive.</p>
+<p>These projects are now closed. Where their work is still online, the links are below.</p>
 <ul class="archive">
   <li><h3>Community Data PA</h3>
-    <p>Data systems, apps and maps for communities and organizations across Pennsylvania, built on ArcGIS Online. It produced a statewide set of community indicators, a vulnerability map, and a custom boundary structure for joining census data with data that communities collect themselves. The project hub is still online as an archive: <a href="https://community-data-pa-communitydata.hub.arcgis.com/">Community Data PA hub</a>.</p></li>
+    <p>Data systems, apps and maps for communities and organizations across Pennsylvania, built on ArcGIS Online. It produced a statewide set of community indicators, a vulnerability map, and a custom boundary structure for joining census data with data that communities collect themselves.</p>
+    <ul>
+      <li><a href="https://community-data-pa-communitydata.hub.arcgis.com/">The Community Data PA hub</a></li>
+      <li><a href="https://communitydata.maps.arcgis.com/apps/dashboards/64d8b9f9ee2145d1a4c8db70c0857f3b">Vulnerable populations in Pennsylvania</a>, one of fifteen dashboards built on the 2020 American Community Survey</li>
+      <li><a href="https://communitydata.maps.arcgis.com/apps/dashboards/94b51b955395445481c1b8f08c110f1b">Internet and digital access in Pennsylvania</a></li>
+      <li><a href="https://communitydata.maps.arcgis.com/apps/dashboards/48c092bc1a394e68ab3ca28c1423052c">Hospitals and social vulnerability in Pennsylvania</a>, mapping hospital closures, 2022</li>
+    </ul></li>
   <li><h3>Pennsylvania COVID-19 information hub</h3><span class="when">2020</span>
-    <p>In the first months of the pandemic, the hub gathered county case counts, state guidance and a statewide list of resources, and shared them through a public discussion group.</p></li>
-  <li><h3>People's Census</h3><span class="when">from 2017</span>
-    <p>A design for community data: a geodatabase that nests census figures and community collected information in one boundary structure, so that places can be described in their own terms and compared across lines that usually keep data apart.</p></li>
+    <p>In the first months of the pandemic, the hub gathered county case counts, state guidance and a statewide list of resources, and shared them through a public discussion group. Its maps are no longer online.</p></li>
   <li><h3>Powering Forward Listening Project</h3><span class="when">2023</span>
     <p>Small group conversations with Northeastern Pennsylvania residents about the shifts in the fossil fuel system and its workforce: the hopes, fears, opportunities and barriers people saw, and their visions for the future. Run with Cortico and Deloitte, using conversation tools from the MIT Center for Constructive Communication. Participants received a gift card for their time.</p></li>
 </ul>
@@ -108,41 +114,50 @@ def support_buttons():
 
 
 PAGES["support"] = ("Support and policies", "How reader support works, and Junctura's refund, cancellation and privacy policies.", f"""
-<h1>Support and policies</h1>
-<p class="lede">NEPA Next, NEPA Data and Civic Circuitry are free. Readers who find them useful can support them with a one time or monthly payment.</p>
+<h1>Support the public projects</h1>
+<p class="lede">NEPA Next, NEPA Data and Civic Circuitry are free for everyone to read and use. If you find them useful and would like to help keep them going, a one time or monthly contribution is warmly appreciated.</p>
 {support_buttons()}
+<p>Thank you. Every bit of support goes toward keeping the projects running and growing.</p>
 
-<h2>About support payments</h2>
+<h2>The fine print, kept short</h2>
 <dl class="policy">
-  <dt>Who receives them</dt>
-  <dd>Support payments go to Junctura Media, a Pennsylvania business. They are not donations to a charity and are not tax deductible.</dd>
-  <dt>Payment processing</dt>
-  <dd>Payments are processed by Stripe. Junctura never sees or stores card numbers.</dd>
+  <dt>Where your support goes</dt>
+  <dd>To Junctura Media, the Pennsylvania business that runs the projects. Because Junctura is a business rather than a charity, support is not tax deductible.</dd>
+  <dt>Paying safely</dt>
+  <dd>Payments go through Stripe. Your card details never reach Junctura.</dd>
   <dt>Refunds</dt>
-  <dd>Support payments are not refunded. A payment made in error, such as a duplicate charge, is returned in full; write to {MAIL}.</dd>
+  <dd>Support payments are not refunded. If something goes wrong, such as a duplicate charge, just write to {MAIL} and it will be returned in full.</dd>
   <dt>Monthly support</dt>
-  <dd>Cancel at any time by writing to {MAIL}. No further payments are taken after cancellation.</dd>
-  <dt>Client services</dt>
+  <dd>You can stop at any time. Write to {MAIL} and no further payments will be taken.</dd>
+  <dt>Client work</dt>
   <dd>Work for clients is scoped and priced in writing before it begins, and any refund follows that written agreement.</dd>
 </dl>
 
 <h2 id="privacy">Privacy</h2>
 <dl class="policy">
-  <dt>This site</dt>
-  <dd>The site sets no cookies and runs no analytics or tracking.</dd>
-  <dt>Email</dt>
-  <dd>Messages sent to {MAIL} are used only to answer them and to send receipts. They are not shared or sold.</dd>
+  <dt>No cookies, no tracking</dt>
+  <dd>This site sets no cookies and runs no analytics.</dd>
+  <dt>Your email</dt>
+  <dd>Messages to {MAIL} are used only to reply and to send receipts. They are never shared or sold.</dd>
   <dt>Payments</dt>
-  <dd>Stripe handles card details under its own privacy policy. Junctura receives the name, email address and amount of each payment.</dd>
+  <dd>Stripe keeps card details under its own privacy policy. Junctura sees only the name, email address and amount of each payment.</dd>
 </dl>
-<p>Questions about any of this go to {MAIL}.</p>
+<p>Questions about any of this are welcome at {MAIL}.</p>
 """)
 
 PAGES["contact"] = ("Contact", "How to reach Junctura Media.", f"""
-<h1>Contact</h1>
-<p class="lede">Write to {MAIL}.</p>
-<p>For a project, say what you need, who it is for and when you need it. For anything about a support payment, include the date and amount.</p>
-<p>Junctura Media<br>Wilkes-Barre, Pennsylvania</p>
+<h1>Get in touch</h1>
+<p class="lede">Whether you have a project in mind, a question about one of the public projects, or simply want to say hello, you are very welcome to write.</p>
+<p>The address is {MAIL}. Every message is read and answered personally.</p>
+<h2>A few things that help</h2>
+<dl class="policy">
+  <dt>For a project</dt>
+  <dd>A few lines about the question or need, who it is for, and any timing you are working to. There is no need to have it all worked out; a first conversation is a good place to start.</dd>
+  <dt>For a support payment</dt>
+  <dd>The date and amount, so it can be found quickly.</dd>
+</dl>
+<p>Thank you for reaching out.</p>
+<p class="muted">Junctura Media<br>Wilkes-Barre, Pennsylvania</p>
 """)
 
 PAGES["404"] = ("Not found", "Page not found.", """
